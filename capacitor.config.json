@@ -1,0 +1,11 @@
+{
+  "appId": "com.shaxwashar.game",
+  "appName": "شاخ و شار",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#101b16",
+    "preferredContentMode": "mobile"
+  }
+}
